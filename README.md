@@ -33,8 +33,8 @@ This end-to-end Data Analytics project explores and analyzes retail sales transa
 ---
 
 ## 📈 Dashboard Preview
-![Retail Sales Dashboard](sales_dashboard.png)
 
+![Retail Sales Dashboard](Screenshot%202026-12-07%20002909.png)
 ---
 
 ## 🚀 How to Use This Project
